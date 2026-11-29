@@ -101,7 +101,7 @@ I'm currently focusing on two personal projects. Each has a different purpose an
 
 ClipNova turns long videos into short vertical clips for TikTok and YouTube Shorts. It uses Whisper for speech transcription and YuNet for face-based reframing, generates Russian karaoke-style subtitles, adds an opening hook and includes a built-in editor.
 
-Version **1.7.0** supports files up to 100 GB through streaming processing without creating a temporary copy. Builds are available for Windows x64 and macOS (ARM and Intel), with all required dependencies included.
+Supports files up to 100 GB through streaming processing without creating a temporary copy. Builds are available for Windows x64 and macOS (ARM and Intel), with all required dependencies included.
 
 <sub>STATUS: &nbsp; 🟣 In Development</sub>
 
