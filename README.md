@@ -1,62 +1,62 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=36&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=760&height=90&lines=MOLFEXX;Developer+%26+Project+Builder;Python+%2F+JavaScript+%2F+Automation" alt="Molfexx animated heading" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=36&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=760&height=90&lines=MOLFEXX;Разработка+%26+собственные+проекты;Python+%2F+Kotlin+%2F+Automation" alt="Анимированный заголовок Molfexx" />
 
 <br />
 
-### Independent Developer · Software · Automation · Game Development
+### Разработчик · Программное обеспечение · Автоматизация · Собственные проекты
 
 <p>
-  <img src="https://img.shields.io/badge/FOCUS-Building%20real%20projects-171923?style=for-the-badge&labelColor=171923&color=8B7CFF" alt="Building real projects" />
-  <img src="https://img.shields.io/badge/STATUS-In%20development-171923?style=for-the-badge&labelColor=171923&color=8B7CFF" alt="In development" />
+  <img src="https://img.shields.io/badge/НАПРАВЛЕНИЕ-Создание%20проектов-171923?style=for-the-badge&labelColor=171923&color=8B7CFF" alt="Создание проектов" />
+  <img src="https://img.shields.io/badge/СТАТУС-В%20разработке-171923?style=for-the-badge&labelColor=171923&color=8B7CFF" alt="В разработке" />
 </p>
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## 01 / ОБО МНЕ
 
-Hey! I'm **Molfexx**.
+Привет! Я **Molfexx** — разработчик, который увлекается созданием программного обеспечения, автоматизацией и разработкой собственных цифровых продуктов.
 
-I'm an independent developer interested in creating software, useful tools and interactive projects. I enjoy taking an idea from the first concept to a working product — planning its structure, experimenting with technologies, building features and improving the result over time.
+Мне интересно не просто писать код, а превращать идеи в полноценные проекты: продумывать концепцию, разрабатывать функциональность, работать над интерфейсом и постепенно улучшать результат.
 
-My main interests are **Python development, JavaScript, automation, AI integrations and game-related software**. I like projects where different technologies come together to solve a practical problem.
+В основном я занимаюсь разработкой приложений, инструментов автоматизации, программ с интеграцией искусственного интеллекта и проектов, связанных с игровыми технологиями.
 
-I don't want to limit myself to one direction. I'm constantly exploring new approaches, learning through practice and trying to make every next project better than the previous one.
+Стараюсь постоянно расширять свои знания, пробовать новые инструменты и получать практический опыт на собственных разработках.
 
 <br />
 
-## 02 / WHAT I DO
+## 02 / НАПРАВЛЕНИЯ РАБОТЫ
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⌘ Software Development</h3>
-      <p>Building applications and utilities, working with project structure, logic, integrations and user-facing features.</p>
+      <h3>⌘ Разработка приложений</h3>
+      <p>Создание самостоятельных программ и утилит: от первоначальной идеи и архитектуры до готовой функциональности.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙ Automation & Bots</h3>
-      <p>Creating tools that automate repetitive tasks, connect services and make everyday workflows easier.</p>
+      <h3>⚙ Автоматизация и боты</h3>
+      <p>Разработка инструментов, которые упрощают повседневные задачи, автоматизируют процессы и объединяют различные сервисы.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✳ Artificial Intelligence</h3>
-      <p>Experimenting with AI assistants, local models, intelligent features and integrations with existing applications.</p>
+      <h3>✳ Искусственный интеллект</h3>
+      <p>Работа с локальными ИИ-моделями, интеллектуальными помощниками и интеграциями искусственного интеллекта.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>◈ Game-related Projects</h3>
-      <p>Exploring game systems, custom clients, gameplay ideas, progression mechanics and interactive experiences.</p>
+      <h3>◈ Игровые проекты</h3>
+      <p>Разработка собственных игровых инструментов, клиентов, дополнительных функций и решений для игровых сообществ.</p>
     </td>
   </tr>
 </table>
 
 <br />
 
-## 03 / PROGRAMMING LANGUAGES
+## 03 / ЯЗЫКИ ПРОГРАММИРОВАНИЯ
 
-These are the two programming languages I work with and use while developing my projects.
+В работе над проектами использую два основных языка программирования:
 
 <div align="center">
   <table>
@@ -64,12 +64,12 @@ These are the two programming languages I work with and use while developing my 
       <td align="center" width="50%">
         <img src="https://skillicons.dev/icons?i=python" width="56" alt="Python" />
         <br /><b>Python</b>
-        <br /><sub>Applications, automation, bots and AI integrations.</sub>
+        <br /><sub>Приложения, автоматизация, боты и интеграции с ИИ.</sub>
       </td>
       <td align="center" width="50%">
-        <img src="https://skillicons.dev/icons?i=javascript" width="56" alt="JavaScript" />
-        <br /><b>JavaScript</b>
-        <br /><sub>Web functionality, interfaces and interactive features.</sub>
+        <img src="https://skillicons.dev/icons?i=kotlin" width="56" alt="Kotlin" />
+        <br /><b>Kotlin</b>
+        <br /><sub>Скрипты, расширение функциональности и работа с игровыми проектами.</sub>
       </td>
     </tr>
   </table>
@@ -77,73 +77,76 @@ These are the two programming languages I work with and use while developing my 
 
 <br />
 
-## 04 / TECHNOLOGIES & TOOLS
+## 04 / ТЕХНОЛОГИИ И ИНСТРУМЕНТЫ
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github,vscode,robloxstudio" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,kotlin,git,github,vscode,html,css" alt="Технологии и инструменты" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Local%20AI-171923?style=flat-square&logo=ollama&logoColor=9B8CFF" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Telegram-Integrations-171923?style=flat-square&logo=telegram&logoColor=9B8CFF" alt="Telegram" />
-  <img src="https://img.shields.io/badge/Git-Version%20Control-171923?style=flat-square&logo=git&logoColor=9B8CFF" alt="Git" />
+  <img src="https://img.shields.io/badge/Ollama-Локальный%20ИИ-171923?style=flat-square&logo=ollama&logoColor=9B8CFF" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Telegram-Интеграции-171923?style=flat-square&logo=telegram&logoColor=9B8CFF" alt="Telegram" />
+  <img src="https://img.shields.io/badge/Git-Контроль%20версий-171923?style=flat-square&logo=git&logoColor=9B8CFF" alt="Git" />
 </p>
 
 <br />
 
-## 05 / CURRENT PROJECTS
+## 05 / ПРОЕКТЫ В РАЗРАБОТКЕ
 
-A few projects I'm currently putting time into. They're at different stages of development, and their features and direction may evolve as the work progresses.
+Сейчас основное внимание уделяю двум собственным проектам. Каждый из них решает отдельную задачу и развивается по мере реализации новых возможностей.
 
 ### ✦ ClipNova
-**Software project · In development**
 
-ClipNova is one of my current projects. I'm working on shaping the idea into a useful product, developing its structure and gradually building out its functionality.
+**Локальное приложение для автоматической нарезки видео**
 
-The focus is on creating a clear, convenient experience and making the project flexible enough to grow with future updates.
+ClipNova превращает длинные видео в короткие вертикальные ролики для TikTok и YouTube Shorts. Приложение распознаёт речь с помощью Whisper, кадрирует изображение по лицу через YuNet, создаёт русские караоке-субтитры, добавляет хук и предоставляет встроенный редактор.
 
-<sub>STATUS: &nbsp; 🟣 In active development</sub>
+В версии **1.7.0** реализована потоковая обработка файлов размером до 100 ГБ без создания временной копии. Приложение доступно для Windows x64 и macOS (ARM и Intel), а необходимые зависимости уже включены в сборки.
+
+<sub>СТАТУС: &nbsp; 🟣 В разработке</sub>
 
 ---
 
 ### ◈ MolfexxClient
-**Minecraft client · In development**
 
-MolfexxClient is my own client project for Minecraft. The goal is to build a distinct project with its own identity, interface and set of features.
+**Собственный чит-клиент для Minecraft**
 
-Development includes planning the client structure, working on its components and improving the overall user experience step by step.
+MolfexxClient — проект собственного Minecraft-клиента, ориентированного на гибкую настройку и расширяемость. Поддерживает версии **1.12.2, 1.16.5 и более новые**.
 
-<sub>STATUS: &nbsp; 🟣 In active development</sub>
+Одна из ключевых возможностей — поддержка пользовательских скриптов на **Kotlin**, позволяющая создавать собственные дополнения, настраивать поведение клиента и расширять его функциональность под индивидуальные задачи.
 
-<br />
-
-## 06 / HOW I WORK
-
-- **Build first, improve continuously.** I prefer learning by creating real projects.
-- **Focus on usability.** A feature should be useful, understandable and convenient.
-- **Experiment with technologies.** I'm always open to testing new tools and approaches.
-- **Think long-term.** I want projects to have room for improvements and future development.
+<sub>СТАТУС: &nbsp; 🟣 В разработке</sub>
 
 <br />
 
-## 07 / GITHUB STATISTICS
+## 06 / ПОДХОД К РАЗРАБОТКЕ
+
+- **Практика прежде всего.** Предпочитаю изучать технологии в процессе создания реальных проектов.
+- **Внимание к деталям.** Стараюсь продумывать не только функциональность, но и удобство использования.
+- **Постоянное развитие.** Изучаю новые инструменты и ищу более эффективные способы решения задач.
+- **Самостоятельные решения.** Люблю экспериментировать, проверять идеи и доводить начатое до результата.
+- **Работа на перспективу.** Стараюсь создавать проекты, которые можно развивать и дополнять в будущем.
+
+<br />
+
+## 07 / СТАТИСТИКА GITHUB
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MolfexxVime&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=9B8CFF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MolfexxVime&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=9B8CFF&text_color=C9D1D9&rank_icon=github" alt="Статистика GitHub" />
   <br /><br />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MolfexxVime&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Most used languages" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MolfexxVime&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Часто используемые языки" />
 </div>
 
 ---
 
 <div align="center">
 
-### IDEAS INTO PROJECTS. PROJECTS INTO PROGRESS.
+### ОТ ИДЕИ — К РЕАЛИЗАЦИИ. ОТ ПРОЕКТА — К РЕЗУЛЬТАТУ.
 
-<sub>Thanks for stopping by my profile.</sub>
+<sub>Спасибо, что заглянули в мой профиль!</sub>
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=MolfexxVime&style=flat-square&color=8B7CFF&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=MolfexxVime&style=flat-square&color=8B7CFF&label=ПРОСМОТРЫ+ПРОФИЛЯ" alt="Просмотры профиля" />
 
 </div>
