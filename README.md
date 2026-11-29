@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=36&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=760&height=90&lines=MOLFEXX;Разработка+%26+собственные+проекты;Python+%2F+Kotlin+%2F+Automation" alt="Анимированный заголовок Molfexx" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=36&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=760&height=90&lines=MOLFEXX;Разработка+%26+собственные+проекты;Python+%2F+Kotlin+%2F+Автоматизация" alt="Анимированный заголовок Molfexx" />
 
 <br />
 
@@ -132,9 +132,9 @@ MolfexxClient — проект собственного Minecraft-клиента
 ## 07 / СТАТИСТИКА GITHUB
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MolfexxVime&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=9B8CFF&text_color=C9D1D9&rank_icon=github" alt="Статистика GitHub" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MolfexxVime&locale=ru&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=9B8CFF&text_color=C9D1D9&rank_icon=github" alt="Статистика GitHub" />
   <br /><br />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MolfexxVime&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Часто используемые языки" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MolfexxVime&locale=ru&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Часто используемые языки" />
 </div>
 
 ---
